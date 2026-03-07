@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <header class="panel__header">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1>Snake</h1>
+          </div>
+          <button id="restart-button" class="button" type="button">Restart</button>
+        </header>
+
+        <div class="status">
+          <p>Score: <span id="score">0</span></p>
+          <p>Status: <span id="status">Ready</span></p>
+        </div>
+
+        <div class="board-wrap">
+          <div
+            id="board"
+            class="board"
+            role="application"
+            aria-label="Snake game board"
+            tabindex="0"
+          ></div>
+        </div>
+
+        <div class="controls">
+          <button class="button" data-direction="up" type="button">Up</button>
+          <div class="controls__row">
+            <button class="button" data-direction="left" type="button">Left</button>
+            <button class="button" data-direction="down" type="button">Down</button>
+            <button class="button" data-direction="right" type="button">Right</button>
+          </div>
+        </div>
+
+        <p class="hint">Use arrow keys or WASD. Press space to pause. Restart after game over.</p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
